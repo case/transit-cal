@@ -1,5 +1,5 @@
 # Every jar the validator runs with: SHA-256, then Maven Central path. The image build fetches nothing else.
-f4cac5c4a16d8c0f2228ad0e3221b90d069ae0efea73402b51888468e86405f9 org/mnode/ical4j/ical4j/4.4.0/ical4j-4.4.0.jar
+c51adf96d07ffbb944395c0066575108b1186945899081eacba0caa6da9a2e67 org/mnode/ical4j/ical4j/4.5.0/ical4j-4.5.0.jar
 47504a3ce71d73a1b0af07675546b8d8c5af87f82ef12b6381f9eb3c17dd5a5b commons-codec/commons-codec/1.23.0/commons-codec-1.23.0.jar
 2ea88052c8662bf51874f4159467ba24b040b22dfd54d2596e11936896c76192 org/apache/commons/commons-lang3/3.22.0/commons-lang3-3.22.0.jar
 af10f12e7a1afc93a1fae5c5c6977c19b13aa7df54353555ae0b9ca89fa19629 org/threeten/threeten-extra/1.11.0/threeten-extra-1.11.0.jar
